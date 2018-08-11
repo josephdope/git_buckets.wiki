@@ -24,6 +24,7 @@ I then viewed the summary to gain a better idea of the distribution of the varia
 
 I also wanted to get a better idea of the averages for the different variables by position. I used the command `aggregate(.~POS, data = dataset, FUN = 'mean')` to do such. This produced the following table:
 
+![](https://raw.githubusercontent.com/josephdope/git_buckets/master/mean_table.PNG)
 
 Based on this table, it appears that a lot of the positions are pretty easily separable by size. I decided to open up Tableau and plot the positions according to Height and Weight. 
 
