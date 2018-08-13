@@ -1,4 +1,4 @@
-So here's the deal. Every year, the coaches of the football team for Very Fake High School are subjected to a lot of debate and lobbying from players and their parents over what position they should play. They've had enough. They decided they're going to let a smart computer decide positions for their players. 
+So, here's the deal. Every year, the coaches of the football team for Very Fake High School are subjected to a lot of debate and lobbying from players and their parents over what position they should play. They've had enough. They decided they're going to let a smart computer decide positions for their players. 
 
 They dug through their archives and found all of the characteristics and positions of their successful players. They conveniently had an Excel spreadsheet that they had been keeping for years. They employed my services to build them a predictive algorithm so relieve their position picking headache once and for all. Here's how that went:
 
