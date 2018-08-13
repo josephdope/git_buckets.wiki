@@ -10,7 +10,7 @@ I decided the programming language R would be a good fit for this problem. The f
 
 I then viewed the structure of the data set using the command: `str(dataset)`
 
-The data set I received was pretty well configured. There were 7 independent variables (Height, Weight, Catch, Speed, Blocking, Tackling, and Throwing). The dependent variable, Position, had 10 different categories (QB, RB, FB, WR, TE, OL, DL, LB, CB, and S) representing all of the different positions. There was only a single change that needed to be made to the data set for it to be ready for analysis. The formatting for the Height variable needed to be changed from "06-01" to an integer such that it reflected 73 inches. This was pretty easily done by executing the following:
+The data set I received was pretty well configured. There were 7 independent variables (Height, Weight, Catch, Speed, Blocking, Tackling, and Throwing). The dependent variable, Position, had 10 different categories (QB, RB, FB, WR, TE, OL, DL, LB, CB, and S) representing all of the different positions. There was only a single change that needed to be made to the data set for it to be ready for analysis. The formatting for the Height variable needed to be changed from "##-##" format to an integer such that it reflected the number of inches. This was pretty easily done by executing the following:
 
 `dataset$HT <- as.character(dataset$HT)`
 
